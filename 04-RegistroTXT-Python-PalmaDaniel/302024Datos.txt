@@ -1,0 +1,14 @@
+Nombres: Daniel 
+Apellidos: Palma
+Edad: 24 anios
+Estatura: 1.73
+Telefono: 9671580856
+Genero: Hombre
+
+Nombres: Daniel Tonatiuh
+Apellidos: Palma Garcia
+Edad: 24 anios
+Estatura: 1.73 cm
+Telefono: 9671580856
+Genero: Hombre
+
